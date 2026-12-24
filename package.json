@@ -7,13 +7,13 @@
     "name": "任汝豪",
     "url": "https://github.com/renruhaocd"
   },
-  "homepage": "https://github.com/renruhaocd/dsh-plugin#readme",
+  "homepage": "https://github.com/renruhaocd/dsh-variable#readme",
   "bugs": {
-    "url": "https://github.com/renruhaocd/dsh-plugin/issues"
+    "url": "https://github.com/renruhaocd/dsh-variable/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/renruhaocd/dsh-plugin.git"
+    "url": "git+https://github.com/renruhaocd/dsh-variable.git"
   },
   "keywords": [
     "deepseek-harness",

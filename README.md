@@ -68,7 +68,7 @@ The user configured the variables below in Settings → 变量配置 (Variables)
 ## 安装
 
 - **本地目录**：在插件管理器中选择 **添加插件**，安装本目录；或使用 `plugin_manager` 的 `install_bundle`，目标为本目录的绝对路径。
-- **GitHub 源码**：`dsh plugin add github:renruhaocd/dsh-plugin`。
+- **GitHub 源码**：`dsh plugin add github:renruhaocd/dsh-variable`。
 - **npm**（发布后）：`dsh plugin add dsh-variable`。
 - **插件市场**（上架后）：先安装插件市场 [dshmarket](https://github.com/dsh-market/dsh-market)，再在市场中搜索 `dsh-variable`（Variables）。
 

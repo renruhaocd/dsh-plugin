@@ -18,7 +18,7 @@ test('the package is ready to publish and to be listed', () => {
   assert.equal(manifest.license, 'MIT');
   assert.ok(fs.existsSync(new URL('LICENSE', root)), 'LICENSE exists');
   assert.equal(typeof manifest.repository, 'object');
-  assert.match(manifest.repository.url, /github\.com\/renruhaocd\/dsh-plugin/);
+  assert.match(manifest.repository.url, /github\.com\/renruhaocd\/dsh-variable/);
   assert.ok(Array.isArray(manifest.keywords) && manifest.keywords.includes('dsh-plugin'));
   assert.ok(manifest.files.includes('LICENSE'));
   assert.ok(manifest.files.includes('cordis.patch.yml'));
