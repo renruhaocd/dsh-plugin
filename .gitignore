@@ -1,0 +1,12 @@
+# Scratch files from local debugging
+.tmp_*
+
+# Dependencies and build output (the plugin itself has no build step)
+node_modules/
+dist/
+*.tgz
+
+# Logs and editor / OS noise
+*.log
+.DS_Store
+Thumbs.db

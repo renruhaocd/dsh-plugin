@@ -1,0 +1,6 @@
+# Bundle patch layer: one row loads this package's main entry (the Host half).
+# The package.json `dsh.client` declaration makes the web app load ./client as
+# the browser half, which registers the Settings page 「变量配置」.
+- insert:
+    - id: dsh-variable
+      name: dsh-variable
