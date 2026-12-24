@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Variables",
+    "description": "Adds a Variables page to Settings: add, edit, delete and save variables that persist in the plugin configuration. The enabled variables are read before every model request and written into the system prompt, and a saved change applies to later requests immediately. A secret value is never sent to the browser but is still provided to the model."
+  }
+}
